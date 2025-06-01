@@ -1,34 +1,36 @@
-# "Uninstall Canceled" Error?
+# "Uninstall Canceled" Error in modcore EM
 
-Did you see the message "Extension XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX uninstall canceled by user" in the NG Extension Manager? It's okay! Let's talk about what that means.
+Have you encountered the message "Extension XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX (identifier or name of the extension) uninstall canceled by user" within the **modcore Extension Manager**? This message indicates that the uninstallation process was interrupted. Let's clarify its meaning and outline troubleshooting steps.
 
-**What Does It Mean?**
+## Understanding the Message
 
-* **You Said "Stop!"**
-    * This message usually means that you clicked the "stop" or "cancel" button when you were trying to uninstall an extension.
-    * The NG Extension Manager just wants to let you know that the uninstall didn't finish.
+* **User Intervention:**
+    This message primarily signifies that the user explicitly halted the uninstallation by clicking a "stop" or "cancel" button. The **modcore Extension Manager** is simply providing a notification that the process did not complete.
 
-* **Something Else Stopped It**
-    * Sometimes, even if you didn't click "cancel," something else might have stopped the uninstall.
+* **External Interruption:**
+    In some instances, even without direct user cancellation, an external factor might have interrupted the uninstallation process.
 
-**What Can You Do?**
+---
 
-1.  **Try Again!**
-    * If you still want to get rid of the extension, try uninstalling it again. Just make sure you let it finish this time!
+## Resolving the Issue
 
-2.  **Use Chrome's Way!**
-    * You can also uninstall extensions directly through Chrome:
-        * Open Chrome and type `chrome://extensions` in the address bar.
-        * Find the extension and click "Remove."
+1.  **Attempt Re-uninstallation:**
+    If you still wish to remove the extension, please initiate the uninstallation process again. Ensure the process is allowed to complete without interruption.
 
-3.  **Ask a Grown-Up!**
-    * If you can't uninstall the extension, it might mean that your school or family is in charge of it. Ask a grown-up for help.
-    * Also, if your computer is acting strange, a grown up can help you scan for viruses.
+2.  **Utilize Chrome's Native Uninstallation:**
+    Alternatively, you can uninstall extensions directly through the Chrome browser:
+    * Open Chrome and type `chrome://extensions` in the address bar.
+    * Locate the extension and click "**Remove**."
 
-4.  **Don't Worry!**
-    * If you know you clicked "cancel," then this message is nothing to worry about!
+3.  **Administrative Control:**
+    If you are unable to uninstall the extension, it might be under the management of an organizational policy (e.g., school or corporate network). In such cases, please consult with your system administrator or the relevant authority.
 
-**Important Tip:**
+4.  **No Action Required (If Canceled Intentionally):**
+    If you intentionally canceled the uninstallation, this message is merely informative and requires no further action.
 
-* Be careful when uninstalling extensions! Some extensions might do important things.
-* If you don't know what an extension does, ask a grown up, or research it online before you uninstall it.
+---
+
+## Important Considerations
+
+* Exercise caution when uninstalling extensions, as some may provide critical functionalities.
+* If you are unsure of an extension's purpose, it is advisable to research it online or consult with an experienced user before proceeding with uninstallation.
