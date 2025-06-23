@@ -1,5 +1,8 @@
 # modcore EM: Updates Page Documentation
 
+> [!WARNING]
+The updates page was discontinued in version 2.3.81.
+
 This document provides comprehensive information regarding the "Updates" functionality within the **modcore Extension Manager** (short name: **modcore EM**). It details how to check for new versions, understand status indicators, manage notifications, and configure update settings.
 
 ## 1. Accessing the Updates Page
