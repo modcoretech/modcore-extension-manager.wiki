@@ -10,8 +10,8 @@ The navigation bar at the top of modcore EM provides quick access to key feature
 
 - **Manage Profiles** — Create or manage profiles. [Learn more about Profiles](#profiles-tailor-your-extension-setup)  
 - **Manage Groups** — Create or manage extension groups. [Learn more about Groups](#groups-organize-your-extensions)  
-- **Cloud Sync** — Manage Cloud Sync settings for modcore Extension Manager. [Learn more about Cloud Sync](#)  
-- **Automation Rules** — Create automation rules for extensions. [Learn more about Automation Rules](#)  
+- **Cloud Sync** — Manage Cloud Sync settings for modcore Extension Manager. [Learn more about Cloud Sync](https://github.com/modcoretech/modcore-extension-manager/wiki/Cloud-Sync)  
+- **Automation Rules** — Create automation rules for extensions. [Learn more about Automation Rules](https://github.com/modcoretech/modcore-extension-manager/wiki/Automation-Rules)  
 - **More** — Opens a modal with quick links for help, feedback, bug reporting, and more.
 
 ---
@@ -95,7 +95,7 @@ Right-click an extension to access the Quick Actions menu. Available options:
 
 - Extension name, version, and ID  
 - Groups or profiles the extension belongs to  
-- View extension details ([Details Page](#))  
+- View extension details ([Details Page](https://github.com/modcoretech/modcore-extension-manager/wiki/Details-Page))  
 - Add to a group or profile, or remove from all groups/profiles  
 - Uninstall the extension
 
